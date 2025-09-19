@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 50px;
+}
+
+.slider-container {
+  width: 400px;
+  margin: auto;
+}
+
+.slider-track {
+  width: 100%;
+  height: 8px;
+  background-color: #ccc;
+  position: relative;
+  border-radius: 4px;
+}
+
+.slider-thumb {
+  width: 20px;
+  height: 20px;
+  background-color: #007bff;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+}
+
+.slider-value {
+  margin-top: 15px;
+  font-size: 18px;
+  text-align: center;
+}

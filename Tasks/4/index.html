@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Форма банковской карты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card-form">
+    <h2>Информация о банковской карте</h2>
+    <form id="cardForm">
+      <label>
+        Номер карты:
+        <input type="text" id="cardNumber" maxlength="19" placeholder="1234 5678 9012 3456" required>
+      </label>
+      <label>
+        Имя владельца:
+        <input type="text" id="cardHolder" placeholder="IVAN IVANOV" required>
+      </label>
+      <label>
+        Срок действия:
+        <input type="text" id="cardExpiry" maxlength="5" placeholder="MM/YY" required>
+      </label>
+      <label>
+        CVV:
+        <input type="password" id="cardCVV" maxlength="4" placeholder="123" required>
+      </label>
+      <button type="submit">Отправить</button>
+    </form>
+
+    <div id="output" class="card-output"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

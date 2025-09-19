@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.menu ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.menu-item,
+.submenu-item {
+  position: relative;
+  background-color: #f0f0f0;
+  padding: 10px;
+  cursor: pointer;
+  margin-bottom: 2px;
+  border: 1px solid #ccc;
+}
+
+.submenu {
+  display: none;
+  margin-left: 15px;
+}
+
+.submenu-item .submenu {
+  margin-left: 20px;
+}
+
+.show {
+  display: block;
+}
